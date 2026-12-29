@@ -1,0 +1,5 @@
+# Projection specification
+
+Four local corners are c0=(-w/2,-d/2), c1=(w/2,-d/2), c2=(w/2,d/2), c3=(-w/2,d/2). Quarter turn q transforms (x,y) into (x,y),(-y,x),(-x,-y),(y,-x) respectively. The screen mapping is X=200+0.8(A−B), Y=220+0.45(A+B)−z. Base z=0, top z=h and separated plane z=h+lift. The plane is hidden when lift=0. Each side polygon takes two adjacent base corners and their corresponding top corners in reverse order. Original edge normals are (0,-1),(1,0),(0,1),(-1,0). Rotated positive x and y normals face the viewer, so visible edges are (5−q)%4 and (6−q)%4. Projected width is .8(w+d); height is .45(w+d)+h+lift. Volume wdh is arithmetic only.
+
+Default w100/d70/h65/q0/lift0: volume455000, bounds136×141.5; first base corner (188,181.75). Extreme w120/d20/h100/q1/lift40: volume240000, bounds112×203, first cap corner (256,57.5), visible edges0 and1. No real-world calibration or perspective.
