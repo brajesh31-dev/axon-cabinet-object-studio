@@ -1,0 +1,46 @@
+# Axon Cabinet Object Studio
+
+![Original graphical projection study](site/art/hero.svg)
+
+An independently authored fictional object research office, with three original vector specimens and a working axonometric geometry instrument. It is not a product catalogue of manufactured objects, construction guide or engineering specification.
+
+## Index
+- [Studio & instrument](site/index.html)
+- [Model](docs/MODEL.md)
+- [Design](docs/DESIGN.md)
+- [Accessibility](docs/ACCESSIBILITY.md)
+- [Testing](docs/TESTING.md)
+- [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
+
+## Instrument contract
+
+| Control | Bound | Actual output |
+|---|---|---|
+| Width, depth | 20–120 each | Independent local axes |
+| Height | 20–100 | Vertical displacement |
+| Quarter turn | 0, 90, 180, 270° | Rotates local corner coordinates and visible sides |
+| Top plane separation | 0–40 | Independent detached visual top plane |
+
+All dimensions are toy graphic units, not measured quantities. Every projected vertex follows an explicit linear model. The two camera-facing side faces follow the rotated outward normals, retaining original side identity. The top is not a photograph; it is a real SVG polygon. The optional separated plane uses the same width/depth and a different Z coordinate. Its vertical guide marks are illustrative, not assembly instructions. The selected corner marker and receipt track its actual SVG coordinates.
+
+```text
+ width/depth/height/turn/lift draft
+               |
+         normalize / apply
+               |
+    four centered corners × three Z planes
+               |
+       exact quarter turn rotation
+               |
+    linear projection + visible normals
+       |                      |
+    SVG faces          dimensions & receipt
+       |                      |
+       +---- undo or native reset
+```
+
+Apply commits bounded normalized controls; identical settings are a no-op. Undo stores 32 actual applied states, restores all controls and clamps the inspected corner when a separated plane disappears. Reset restores the opening specimen. Pedestal, Plinth and Folio are authored fictional presets and genuine transactions. A plain-text dimension receipt includes local volume, orientation and screen bounds. No collision, structural, manufacturing or material simulation is claimed.
+
+Use Node 24: `npm test`. A static server must deliver the local ES modules with JavaScript MIME type. No runtime libraries, external assets, storage, audio or service calls. The prepared hosted browser fixture uses pinned test-only Playwright and existing Chrome.
+
+Verification at candidate preparation: 2,500 independent rotation/projection parameter combinations and transaction assertions. Actual hosted browser and Pages results are pending observation. This is a source preview, not a separate license, release or registry availability claim.
