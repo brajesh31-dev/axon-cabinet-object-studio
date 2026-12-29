@@ -1,0 +1,3 @@
+# Verification
+
+`npm test` exercises 5 widths × 5 depths × 5 heights × 4 turns × 5 separations = 2,500 finite combinations. Independent trigonometric rotation agrees with exact quarter-turn permutations. Every projected point and visible normal, side polygon vertex order, volume and bound is checked. Transactions verify clamping, no-op, history cap and reset. Browser fixture uses existing Chrome and pinned test-only Playwright with 1280/768/390/320 widths and both motion preferences. It verifies actual dimensions, draft isolation, keyboard range endpoints, touch Apply, exact cap/guide DOM, selected marker, Undo and preset, reset, no overflow or page errors and a local custom404. Hosted execution pending at candidate preparation.
