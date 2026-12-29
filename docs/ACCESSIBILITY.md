@@ -1,0 +1,3 @@
+# Accessibility
+
+The header links and skip link are native. All five inputs and the projected corner inspector have explicit labels, and real native keyboard interaction. Visible focus rings remain on a high-contrast field. A live status confirms Apply, Undo, Reset and preset changes. SVG title describes the object; text receipts independently expose its coordinates, dimensions and side identities. The figure uses no color-only state. Narrow layouts stack instrument and draft panel. Reduced-motion mode disables smooth scrolling and added transitions.
