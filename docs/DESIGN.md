@@ -1,0 +1,3 @@
+# Independent design and provenance
+
+Axon Cabinet uses an industrial blueprint register with a strong off-black field, ivory typography, cobalt side faces and an orange separated-plane accent. Four independent SVGs were authored as original geometric artwork for the fictional object index; no stock or external assets, imported proprietary fonts or copied templates. The official [Framer Material marketplace listing](https://www.framer.com/marketplace/templates/material/) supplied only the broad editorial object-led portfolio concept. No source, content, art, layout or license is copied or transferred. The actual workbench is an original native DOM/SVG implementation.
